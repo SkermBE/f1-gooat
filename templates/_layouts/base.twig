@@ -7,6 +7,9 @@
 	topNavItems: globalHeader.fieldTopNav ??? null
 }) %}
 
+{% set isProduction = craft.app.env == 'production' %}
+{% set devModeOff   = not craft.app.config.general.devMode %}
+
 {% if bodyClass is not defined %}
 	{% set bodyClass = entry is defined ? "#{entry.section.handle|capitalize}Page" : craft.app.request.segments|first %}
 {% endif %}
@@ -30,6 +33,9 @@
 
 		{# Site fonts #}
 		{% include "_partials/head/site_fonts" %}
+
+		{# Plausible tacking  #}
+		{% include "_partials/cookies/_plausible" %}
 
 		{# Inline JS #}
 		<script type="text/javascript">
