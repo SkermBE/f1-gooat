@@ -44,6 +44,7 @@ fieldLayouts:
 fs: files
 handle: files
 name: Bestanden
+propagationMethod: all
 sortOrder: 1
 subpath: ''
 titleTranslationKeyFormat: null

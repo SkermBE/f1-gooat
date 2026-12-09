@@ -5,6 +5,7 @@ entryTypes:
     uid: 1541ac85-c9a2-49ea-8b52-7e77f28e0a02 # Players
 handle: players
 maxAuthors: 1
+minAuthors: 1
 name: Players
 previewTargets:
   -

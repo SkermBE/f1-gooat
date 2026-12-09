@@ -5,6 +5,7 @@ entryTypes:
     uid: 4482efdb-66c1-454c-a53c-eec4185542c6 # Races
 handle: races
 maxAuthors: 1
+minAuthors: 1
 name: Races
 previewTargets:
   -

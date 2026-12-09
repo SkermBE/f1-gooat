@@ -5,6 +5,7 @@ entryTypes:
     uid: 6a480a33-0e75-411d-8738-15d2eb5d009e # Drivers
 handle: drivers
 maxAuthors: 1
+minAuthors: 1
 name: Drivers
 previewTargets:
   -

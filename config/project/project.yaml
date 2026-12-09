@@ -1,4 +1,4 @@
-dateModified: 1774987298
+dateModified: 1796833939
 elementSources:
   craft\elements\Entry:
     -
@@ -179,7 +179,7 @@ system:
   live: true
   name: $SITE_NAME
   retryDuration: null
-  schemaVersion: 5.9.0.8
+  schemaVersion: 5.12.0.2
   timeZone: Europe/Brussels
 users:
   allowPublicRegistration: false

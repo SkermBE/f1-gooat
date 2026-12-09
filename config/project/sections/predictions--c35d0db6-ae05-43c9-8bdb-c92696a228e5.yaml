@@ -5,6 +5,7 @@ entryTypes:
     uid: 668cec72-2c2b-407b-a3be-99e1205fc262 # Predictions
 handle: predictions
 maxAuthors: 1
+minAuthors: 1
 name: Predictions
 previewTargets:
   -

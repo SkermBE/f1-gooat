@@ -5,6 +5,8 @@ name: 'Player Email'
 searchable: false
 settings:
   placeholder: null
+tip: null
 translationKeyFormat: null
 translationMethod: none
 type: craft\fields\Email
+warning: null

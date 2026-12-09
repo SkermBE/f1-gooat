@@ -2,10 +2,10 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "craftcms/cms": "^5.9.18",
-    "iwf/craft-control-panel-element-counter": "5.0.8",
-    "nystudio107/craft-emptycoalesce": "^5.0.0",
-    "nystudio107/craft-vite": "^5.0.1",
+    "craftcms/cms": "^5.12.5",
+    "iwf/craft-control-panel-element-counter": "^5.1.1",
+    "nystudio107/craft-emptycoalesce": "^5.0.1",
+    "nystudio107/craft-vite": "^5.0.2",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "require-dev": {
@@ -20,7 +20,7 @@
     "sort-packages": true,
     "optimize-autoloader": true,
     "platform": {
-      "php": "8.2"
+      "php": "8.5"
     }
   },
   "autoload": {
